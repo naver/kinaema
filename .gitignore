@@ -1,0 +1,6 @@
+data
+weights
+out
+__pycache__
+*.egg-info/
+.vscode

@@ -1,0 +1,40 @@
+[project]
+name = "kinaema"
+version = "0.1"
+description = "Kinaema: a recurrent sequence model for memory and pose in motion (NeurIPS 2025)"
+authors = [
+    { name = "Mert Bulent Sariyildiz" },
+    { name = "Philippe Weinzaepfel" },
+    { name = "Guillaume Bono" },
+    { name = "Gianluca Monaci" },
+    { name = "Christian Wolf" },
+]
+readme = { file = "README.md", content-type = "text/markdown" }
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.12"
+dependencies = [
+    "attrs",
+    "numpy>=2",
+    "numpy-quaternion",
+    "matplotlib",
+    "torch==2.9.0",
+    "torchvision",
+    "roma",
+    "tensorboard",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = ["black", "isort", "flake8", "pylint", "torchfix", "ipython"]
+
+[project.urls]
+homepage = "https://europe.naverlabs.com/research/publications/kinaema/"
+source = "https://github.com/naver/kinaema"
+issues = "https://github.com/naver/kinaema/issues"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = { find = { where = ["src"] } }
